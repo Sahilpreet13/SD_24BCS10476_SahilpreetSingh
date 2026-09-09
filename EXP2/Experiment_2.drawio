@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="netflixHLDpage1">
+    <mxGraphModel dx="2060" dy="1124" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=30;" value="Experiment 2&lt;div&gt;Sahilpreet Singh&lt;/div&gt;&lt;div&gt;24BCS10476&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="260" x="700" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="head2" parent="1" style="text;html=1;fontSize=24;fontStyle=1;align=left;" value="NETFLIX — HIGH LEVEL DESIGN (HLD)" vertex="1">
+          <mxGeometry height="34" width="640" x="640" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="head3" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=left;" value="1. Functional / Non-Functional Requirements" vertex="1">
+          <mxGeometry height="26" width="700" x="67" y="281" as="geometry" />
+        </mxCell>
+        <mxCell id="table4" parent="1" style="shape=table;startSize=0;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;fontSize=15;" value="" vertex="1">
+          <mxGeometry height="510" width="640" x="67" y="321" as="geometry" />
+        </mxCell>
+        <mxCell id="row5" parent="table4" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontSize=15;" value="" vertex="1">
+          <mxGeometry height="85" width="640" as="geometry" />
+        </mxCell>
+        <mxCell id="cell6" parent="row5" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=15;" value="&lt;b&gt;&lt;u&gt;Functional Requirements&lt;/u&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="85" width="320" as="geometry">
+            <mxRectangle height="85" width="320" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cell7" parent="row5" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=15;" value="&lt;b&gt;&lt;u&gt;Non-Functional Requirements&lt;/u&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="85" width="320" x="320" as="geometry">
+            <mxRectangle height="85" width="320" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="row8" parent="table4" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontSize=15;" value="" vertex="1">
+          <mxGeometry height="85" width="640" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="cell9" parent="row8" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=15;" value="Users can browse and search for movies / shows" vertex="1">
+          <mxGeometry height="85" width="320" as="geometry">
+            <mxRectangle height="85" width="320" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cell10" parent="row8" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=15;" value="High availability (99.99% uptime)" vertex="1">
+          <mxGeometry height="85" width="320" x="320" as="geometry">
+            <mxRectangle height="85" width="320" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="row11" parent="table4" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontSize=15;" value="" vertex="1">
+          <mxGeometry height="85" width="640" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="cell12" parent="row11" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=15;" value="Users can stream video content with adaptive quality" vertex="1">
+          <mxGeometry height="85" width="320" as="geometry">
+            <mxRectangle height="85" width="320" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cell13" parent="row11" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=15;" value="Low latency streaming, minimal buffering" vertex="1">
+          <mxGeometry height="85" width="320" x="320" as="geometry">
+            <mxRectangle height="85" width="320" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="row14" parent="table4" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontSize=15;" value="" vertex="1">
+          <mxGeometry height="85" width="640" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="cell15" parent="row14" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=15;" value="Users can create multiple profiles under one account" vertex="1">
+          <mxGeometry height="85" width="320" as="geometry">
+            <mxRectangle height="85" width="320" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cell16" parent="row14" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=15;" value="Scalability to support millions of concurrent streams" vertex="1">
+          <mxGeometry height="85" width="320" x="320" as="geometry">
+            <mxRectangle height="85" width="320" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="row17" parent="table4" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontSize=15;" value="" vertex="1">
+          <mxGeometry height="85" width="640" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="cell18" parent="row17" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=15;" value="Users can maintain a watchlist / resume playback" vertex="1">
+          <mxGeometry height="85" width="320" as="geometry">
+            <mxRectangle height="85" width="320" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cell19" parent="row17" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=15;" value="Durability — no loss of video content or user data" vertex="1">
+          <mxGeometry height="85" width="320" x="320" as="geometry">
+            <mxRectangle height="85" width="320" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="row20" parent="table4" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;fontSize=15;" value="" vertex="1">
+          <mxGeometry height="85" width="640" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="cell21" parent="row20" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=15;" value="System recommends content based on viewing history" vertex="1">
+          <mxGeometry height="85" width="320" as="geometry">
+            <mxRectangle height="85" width="320" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cell22" parent="row20" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=15;" value="Adaptive bitrate based on network speed" vertex="1">
+          <mxGeometry height="85" width="320" x="320" as="geometry">
+            <mxRectangle height="85" width="320" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="head23" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=left;" value="2. Back of the Envelope Estimation" vertex="1">
+          <mxGeometry height="26" width="700" x="67" y="895" as="geometry" />
+        </mxCell>
+        <mxCell id="txt24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=17;" value="ASSUMPTIONS:&#xa;Total Registered Users = 250 Million&#xa;Daily Active Users (DAU) = 200 Million&#xa;Avg Watch Sessions / User / Day = 2&#xa;Avg Session Duration = 1 hour&#xa;&#xa;Play Requests / Day = 200M x 2 = 400 Million&#xa;Play Requests / Sec = 400M / 86400 ~ 4630&#xa;At Peak (3x) ~ 14,000 requests/sec&#xa;&#xa;Concurrent Streams at Peak = 20% of DAU = 40 Million" vertex="1">
+          <mxGeometry height="280" width="640" x="67" y="934" as="geometry" />
+        </mxCell>
+        <mxCell id="txt25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=17;" value="STORAGE (VIDEO CONTENT):&#xa;Total Titles (Movies + Shows) = 15,000&#xa;Avg Length = 90 mins, encoded in 6 resolutions (240p - 4K) + audio + subtitles&#xa;Avg Storage / Title (all encodings) = 100 GB&#xa;Total Video Storage = 15,000 x 100 GB = 1.5 PB&#xa;&#xa;USER METADATA:&#xa;Per User Metadata (profile, watch history, preferences) = 10 KB&#xa;Total Metadata Storage = 250M x 10 KB = 2.5 TB" vertex="1">
+          <mxGeometry height="210" width="640" x="67" y="1214" as="geometry" />
+        </mxCell>
+        <mxCell id="txt26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=17;" value="CACHE / CDN:&#xa;Pareto Principle: 20% Popular Titles generate 80% of Traffic&#xa;Hot content cached on CDN edge servers (Open Connect), close to users&#xa;Avg Bitrate = 5 Mbps / stream&#xa;Peak Bandwidth ~ 40M concurrent streams x 5 Mbps ~ 200 Tbps (spread across CDN edges)&#xa;&#xa;SERVERS REQUIRED:&#xa;Assumption - single app server handles ~2000 RPS&#xa;Required App Servers (at peak) = 14000 / 2000 ~ 7-8 servers with load balancing" vertex="1">
+          <mxGeometry height="227" width="640" x="67" y="1454" as="geometry" />
+        </mxCell>
+        <mxCell id="head27" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=left;" value="3. Components Used" vertex="1">
+          <mxGeometry height="26" width="700" x="67" y="1726" as="geometry" />
+        </mxCell>
+        <mxCell id="txt28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=17;" value="- Client Apps (Web / Mobile / Smart TV)&#xa;- DNS&#xa;- CDN — Open Connect Edge Servers (video delivery)&#xa;- API Gateway&#xa;- Load Balancer&#xa;- Application Servers / Microservices (User, Metadata, Search, Billing)&#xa;- Cache Layer (EVCache / Redis)&#xa;- Metadata DB (Cassandra — sharded)&#xa;- Object Storage (S3-like — raw &amp; encoded video files)&#xa;- Video Encoding / Transcoding Service&#xa;- Message Queue (Kafka — watch events)&#xa;- Analytics Service&#xa;- Recommendation Engine (ML pipeline)" vertex="1">
+          <mxGeometry height="360" width="640" x="67" y="1774" as="geometry" />
+        </mxCell>
+        <mxCell id="head29" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=left;" value="4. Flow and Connections — System Architecture" vertex="1">
+          <mxGeometry height="26" width="900" x="1037" y="281" as="geometry" />
+        </mxCell>
+        <mxCell id="box30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;" value="Client&#xa;(Web / Mobile / Smart TV)" vertex="1">
+          <mxGeometry height="60" width="220" x="1290" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="box31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=14;" value="DNS" vertex="1">
+          <mxGeometry height="40" width="100" x="1350" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="box32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=14;fontStyle=1;" value="Load Balancer" vertex="1">
+          <mxGeometry height="50" width="180" x="1310" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="box33" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=14;fontStyle=1;" value="API Gateway" vertex="1">
+          <mxGeometry height="50" width="180" x="1310" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="box34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;fontStyle=1;" value="Application Servers&#xa;(Microservices — ~7-8 instances)" vertex="1">
+          <mxGeometry height="60" width="280" x="1260" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="box35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14;fontStyle=1;" value="Cache Layer&#xa;(EVCache / Redis)&#xa;~ hot metadata" vertex="1">
+          <mxGeometry height="70" width="220" x="910" y="805" as="geometry" />
+        </mxCell>
+        <mxCell id="cyl36" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;" value="Metadata DB&#xa;(Cassandra, sharded)" vertex="1">
+          <mxGeometry height="80" width="220" x="910" y="910" as="geometry" />
+        </mxCell>
+        <mxCell id="cyl37" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;" value="Object Storage&#xa;(Video files, all resolutions)" vertex="1">
+          <mxGeometry height="80" width="220" x="1620" y="805" as="geometry" />
+        </mxCell>
+        <mxCell id="box38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=14;fontStyle=1;" value="CDN&#xa;(Open Connect Edge Servers)" vertex="1">
+          <mxGeometry height="60" width="240" x="1620" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="box39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14;dashed=1;" value="Encoding / Transcoding&#xa;Service" vertex="1">
+          <mxGeometry height="60" width="220" x="1620" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="box40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14;" value="Message Queue&#xa;(Kafka — watch events)" vertex="1">
+          <mxGeometry height="60" width="190" x="1310" y="910" as="geometry" />
+        </mxCell>
+        <mxCell id="box41" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=14;" value="Analytics Service" vertex="1">
+          <mxGeometry height="50" width="190" x="1310" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="box42" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=14;" value="Recommendation Engine&#xa;(ML pipeline)" vertex="1">
+          <mxGeometry height="60" width="190" x="1310" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="e43" edge="1" parent="1" source="box30" style="html=1;endArrow=block;rounded=0;" target="box31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e44" edge="1" parent="1" source="box31" style="html=1;endArrow=block;rounded=0;" target="box32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e45" edge="1" parent="1" source="box32" style="html=1;endArrow=block;rounded=0;" target="box33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e46" edge="1" parent="1" source="box33" style="html=1;endArrow=block;rounded=0;" target="box34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e47" edge="1" parent="1" source="box34" style="html=1;endArrow=block;rounded=0;fontSize=13;" target="box35" value="check cache first">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e48" edge="1" parent="1" source="box35" style="html=1;endArrow=block;rounded=0;dashed=1;fontSize=13;" target="cyl36" value="cache miss">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e49" edge="1" parent="1" source="box34" style="html=1;endArrow=block;rounded=0;" target="cyl36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e50" edge="1" parent="1" source="box34" style="html=1;endArrow=block;rounded=0;fontSize=13;" target="cyl37" value="fetch video pointer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e51" edge="1" parent="1" source="box30" style="html=1;endArrow=block;rounded=0;dashed=1;fontSize=13;" target="box38" value="actual video stream">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e52" edge="1" parent="1" source="box38" style="html=1;endArrow=block;rounded=0;dashed=1;fontSize=13;" target="cyl37" value="origin pull (cache miss)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e53" edge="1" parent="1" source="box34" style="html=1;endArrow=block;rounded=0;fontSize=13;" target="box40" value="log watch event&#xa;(async)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e54" edge="1" parent="1" source="box40" style="html=1;endArrow=block;rounded=0;" target="box41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e55" edge="1" parent="1" source="box41" style="html=1;endArrow=block;rounded=0;" target="box42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e56" edge="1" parent="1" source="box42" style="html=1;endArrow=block;rounded=0;dashed=1;fontSize=13;exitX=0;exitY=0.5;entryX=1;entryY=0.8;" target="box34" value="recommendations">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e57" edge="1" parent="1" source="box39" style="html=1;endArrow=block;rounded=0;dashed=1;fontSize=13;" target="cyl37" value="new content">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e58" edge="1" parent="1" source="cyl37" style="html=1;endArrow=block;rounded=0;dashed=1;fontSize=13;" target="box38" value="push encoded content">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
